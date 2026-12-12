@@ -1,0 +1,36 @@
+# Brings the store's files in: the app's export (tools/lite_store/export_site.py) is packed as a tarball and offered
+# at a short-lived address; .github/import.json names it and its sha256. On a push that changes import.json this job
+# downloads it, refuses it unless the hash matches, replaces everything but .git and .github with it, and commits.
+name: import-site
+on:
+  push:
+    branches: [main]
+    paths: ['.github/import.json']
+permissions:
+  contents: write
+concurrency:
+  group: import-site
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, check, replace
+        run: |
+          set -euo pipefail
+          url=$(jq -r .url .github/import.json)
+          sha=$(jq -r .sha256 .github/import.json)
+          msg=$(jq -r .message .github/import.json)
+          curl -fsSL --retry 5 --retry-all-errors "$url" -o "$RUNNER_TEMP/site.tgz"
+          echo "$sha  $RUNNER_TEMP/site.tgz" | sha256sum -c -
+          # Only plain relative paths: no absolute names, no '..'.
+          if tar -tzf "$RUNNER_TEMP/site.tgz" | grep -E '(^/|(^|/)\.\.(/|$))'; then echo 'unsafe path in tarball'; exit 1; fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec rm -rf {} +
+          tar -xzf "$RUNNER_TEMP/site.tgz" -C .
+          git config user.name FantuanGoGoGo
+          git config user.email 163704080+FantuanGoGoGo@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo 'nothing new'; exit 0; fi
+          git commit -m "$msg"
+          git push
