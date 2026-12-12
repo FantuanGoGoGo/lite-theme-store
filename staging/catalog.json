@@ -1,0 +1,755 @@
+{
+ "format": 2,
+ "revision": 8,
+ "billing": false,
+ "groups": [
+  "Light",
+  "Dark"
+ ],
+ "featured": [
+  "aurora",
+  "tarot",
+  "cottage",
+  "tropical"
+ ],
+ "revoked": [],
+ "themes": [
+  {
+   "id": "midnight",
+   "title": "Midnight",
+   "tagline": "True black for OLED screens, with one grey-blue accent.",
+   "group": "Dark",
+   "price": null,
+   "dark": true,
+   "pack": {
+    "path": "packs/midnight-6.zip",
+    "sha256": "c486593dd4c06acf1ed38c96dd71052f5e260b914233b8446a8331b13047d40f",
+    "size": 8063,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#000000",
+    "card": "#0D0E11",
+    "accent": "#8AB4FF"
+   },
+   "look": {
+    "format": 2,
+    "id": "midnight",
+    "version": 6,
+    "title": "Midnight",
+    "minEngine": 2,
+    "font": null,
+    "corners": {
+     "card": 16
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#000000",
+     "card": "#0D0E11",
+     "well": "#060709",
+     "text": "#E6E8EC",
+     "dim": "#9AA1AB",
+     "accent": "#8AB4FF",
+     "onAccent": "#0A1326",
+     "destructive": "#FF8A80",
+     "badge": "#C5221F",
+     "separator": "#24FFFFFF",
+     "ink": {
+      "line": "#5F6570",
+      "width": 0.8
+     }
+    },
+    "dark": {
+     "page": "#000000",
+     "card": "#0D0E11",
+     "well": "#060709",
+     "text": "#E6E8EC",
+     "dim": "#9AA1AB",
+     "accent": "#8AB4FF",
+     "onAccent": "#0A1326",
+     "destructive": "#FF8A80",
+     "badge": "#C5221F",
+     "separator": "#24FFFFFF",
+     "ink": {
+      "line": "#5F6570",
+      "width": 0.8
+     }
+    },
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/midnight-cover-2ec3990e.webp"
+  },
+  {
+   "id": "latte",
+   "title": "Latte",
+   "tagline": "Cream paper and coffee brown. For slow mornings.",
+   "group": "Light",
+   "price": null,
+   "dark": false,
+   "pack": {
+    "path": "packs/latte-6.zip",
+    "sha256": "31210bbeff1d6df564e8f533f430caa2de714123e7c59947eefbf5d2686a0f63",
+    "size": 36509,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#F3E8DA",
+    "card": "#FBF5EC",
+    "accent": "#964B2C"
+   },
+   "look": {
+    "format": 2,
+    "id": "latte",
+    "version": 6,
+    "title": "Latte",
+    "minEngine": 2,
+    "font": null,
+    "corners": {
+     "card": 22
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#F3E8DA",
+     "card": "#FBF5EC",
+     "well": "#E9DAC6",
+     "text": "#3B2A20",
+     "dim": "#6B5444",
+     "accent": "#964B2C",
+     "onAccent": "#FFF8EE",
+     "destructive": "#A3271D",
+     "badge": "#B4472E",
+     "separator": "#1F3B2A20",
+     "ink": {
+      "width": 0,
+      "shadow": "#3D6B4833",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 6
+     }
+    },
+    "dark": {
+     "page": "#1E1612",
+     "card": "#2B201A",
+     "well": "#15100D",
+     "text": "#F5EADB",
+     "dim": "#C2AE9A",
+     "accent": "#E3A47E",
+     "onAccent": "#2A160C",
+     "destructive": "#FFA898",
+     "badge": "#B4472E",
+     "separator": "#24F5EADB",
+     "ink": {
+      "width": 0,
+      "shadow": "#80000000",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 6
+     }
+    },
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/latte-cover-22dc426f.webp"
+  },
+  {
+   "id": "sakura",
+   "title": "Sakura",
+   "tagline": "Soft pink and white, in a rounded typeface.",
+   "group": "Light",
+   "price": null,
+   "dark": false,
+   "pack": {
+    "path": "packs/sakura-6.zip",
+    "sha256": "6b9e22297c7d877115d1ff0b2cf3f42600b041a0e85eb56564ed7b9c11f4b874",
+    "size": 22353,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#FFF3F6",
+    "card": "#FFFFFF",
+    "accent": "#C23E68"
+   },
+   "look": {
+    "format": 2,
+    "id": "sakura",
+    "version": 6,
+    "title": "Sakura",
+    "minEngine": 2,
+    "font": "Quicksand",
+    "corners": {
+     "card": 24
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#FFF3F6",
+     "card": "#FFFFFF",
+     "well": "#FBE3EA",
+     "text": "#4A2433",
+     "dim": "#7A5262",
+     "accent": "#C23E68",
+     "onAccent": "#FFFFFF",
+     "destructive": "#B3261E",
+     "badge": "#C2305E",
+     "separator": "#1F4A2433",
+     "ink": {
+      "width": 0,
+      "shadow": "#47D9668F",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 6
+     }
+    },
+    "dark": {
+     "page": "#24121B",
+     "card": "#341C28",
+     "well": "#1A0C13",
+     "text": "#FFEFF4",
+     "dim": "#D0AEBB",
+     "accent": "#FF9DBA",
+     "onAccent": "#2A0D18",
+     "destructive": "#FFA79B",
+     "badge": "#C2305E",
+     "separator": "#24FFEFF4",
+     "ink": {
+      "width": 0,
+      "shadow": "#80000000",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 6
+     }
+    },
+    "fontWeights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/sakura-cover-4f5833ba.webp"
+  },
+  {
+   "id": "academia",
+   "title": "Academia",
+   "tagline": "Leather brown and gilt, set in a book serif.",
+   "group": "Dark",
+   "price": "$0.99",
+   "dark": true,
+   "pack": {
+    "path": "packs/academia-6.zip",
+    "sha256": "02338350b3f90965c8ed0bef0f09439f72827c840d382e0c7bbdd49b719c67f6",
+    "size": 29753,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#17120E",
+    "card": "#231B15",
+    "accent": "#D9B45A"
+   },
+   "look": {
+    "format": 2,
+    "id": "academia",
+    "version": 6,
+    "title": "Academia",
+    "minEngine": 2,
+    "font": "EB Garamond",
+    "corners": {
+     "card": 6
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#17120E",
+     "card": "#231B15",
+     "well": "#0F0B08",
+     "text": "#F0E6D0",
+     "dim": "#B3A690",
+     "accent": "#D9B45A",
+     "onAccent": "#17120E",
+     "destructive": "#F0A79A",
+     "badge": "#8E2B32",
+     "separator": "#59D9B45A",
+     "ink": {
+      "line": "#B8963E",
+      "width": 0.9
+     }
+    },
+    "dark": {
+     "page": "#17120E",
+     "card": "#231B15",
+     "well": "#0F0B08",
+     "text": "#F0E6D0",
+     "dim": "#B3A690",
+     "accent": "#D9B45A",
+     "onAccent": "#17120E",
+     "destructive": "#F0A79A",
+     "badge": "#8E2B32",
+     "separator": "#59D9B45A",
+     "ink": {
+      "line": "#B8963E",
+      "width": 0.9
+     }
+    },
+    "fontWeights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/academia-cover-b86cab5a.webp"
+  },
+  {
+   "id": "aurora",
+   "title": "Aurora",
+   "tagline": "Night-sky navy with aurora green.",
+   "group": "Dark",
+   "price": "$0.99",
+   "dark": true,
+   "pack": {
+    "path": "packs/aurora-6.zip",
+    "sha256": "6f7ec17f890760e2ca2c3609e84054fe0d1f71ae00f6bbb781ec1ceea3f0a1dd",
+    "size": 56917,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#070F22",
+    "card": "#101E38",
+    "accent": "#4FE3A1"
+   },
+   "look": {
+    "format": 2,
+    "id": "aurora",
+    "version": 6,
+    "title": "Aurora",
+    "minEngine": 2,
+    "font": "Manrope",
+    "corners": {
+     "card": 20
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#070F22",
+     "card": "#101E38",
+     "well": "#050A18",
+     "text": "#EAF4FF",
+     "dim": "#9FB3CC",
+     "accent": "#4FE3A1",
+     "onAccent": "#04121A",
+     "destructive": "#FF9AA8",
+     "badge": "#C2334F",
+     "separator": "#2E4FE3A1",
+     "ink": {
+      "line": "#994FE3A1",
+      "width": 0.8,
+      "shadow": "#80000000",
+      "shadowX": 0,
+      "shadowY": 4,
+      "shadowBlur": 10
+     }
+    },
+    "dark": {
+     "page": "#070F22",
+     "card": "#101E38",
+     "well": "#050A18",
+     "text": "#EAF4FF",
+     "dim": "#9FB3CC",
+     "accent": "#4FE3A1",
+     "onAccent": "#04121A",
+     "destructive": "#FF9AA8",
+     "badge": "#C2334F",
+     "separator": "#2E4FE3A1",
+     "ink": {
+      "line": "#994FE3A1",
+      "width": 0.8,
+      "shadow": "#80000000",
+      "shadowX": 0,
+      "shadowY": 4,
+      "shadowBlur": 10
+     }
+    },
+    "fontWeights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/aurora-cover-1a28e1bf.webp"
+  },
+  {
+   "id": "tarot",
+   "title": "Tarot",
+   "tagline": "Plum and gold, for reading late.",
+   "group": "Dark",
+   "price": "$0.99",
+   "dark": true,
+   "pack": {
+    "path": "packs/tarot-7.zip",
+    "sha256": "24635e0e09e2a3a767eea40703c5042f65695c8120b60a5234d0f9448f5ab4f8",
+    "size": 86236,
+    "version": 7,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#150E26",
+    "card": "#20163A",
+    "accent": "#E2BE6A"
+   },
+   "look": {
+    "format": 2,
+    "id": "tarot",
+    "version": 7,
+    "title": "Tarot",
+    "minEngine": 2,
+    "font": null,
+    "corners": {
+     "card": 10
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#150E26",
+     "card": "#20163A",
+     "well": "#0D0818",
+     "text": "#F4ECD8",
+     "dim": "#B5A8CC",
+     "accent": "#E2BE6A",
+     "onAccent": "#150E26",
+     "destructive": "#FF9AAE",
+     "badge": "#A8324F",
+     "separator": "#59E2BE6A",
+     "ink": {
+      "line": "#D8B25A",
+      "width": 0.9
+     }
+    },
+    "dark": {
+     "page": "#150E26",
+     "card": "#20163A",
+     "well": "#0D0818",
+     "text": "#F4ECD8",
+     "dim": "#B5A8CC",
+     "accent": "#E2BE6A",
+     "onAccent": "#150E26",
+     "destructive": "#FF9AAE",
+     "badge": "#A8324F",
+     "separator": "#59E2BE6A",
+     "ink": {
+      "line": "#D8B25A",
+      "width": 0.9
+     }
+    },
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/tarot-cover-c9cc90af.webp"
+  },
+  {
+   "id": "cottage",
+   "title": "Cottage",
+   "tagline": "Linen, meadow green and a soft serif.",
+   "group": "Light",
+   "price": "$0.99",
+   "dark": false,
+   "pack": {
+    "path": "packs/cottage-6.zip",
+    "sha256": "58181d0a6cff4c2777f3de0dbe5cf611498c9474ca88c70b72511013681dcf04",
+    "size": 44354,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#FAF4E6",
+    "card": "#FFFDF6",
+    "accent": "#4E6B3E"
+   },
+   "look": {
+    "format": 2,
+    "id": "cottage",
+    "version": 6,
+    "title": "Cottage",
+    "minEngine": 2,
+    "font": "Averia Serif Libre",
+    "corners": {
+     "card": 22
+    },
+    "dashedSeparators": true,
+    "light": {
+     "page": "#FAF4E6",
+     "card": "#FFFDF6",
+     "well": "#EFE5CE",
+     "text": "#3A2E24",
+     "dim": "#6E5E4E",
+     "accent": "#4E6B3E",
+     "onAccent": "#FFFFFF",
+     "destructive": "#A3271D",
+     "badge": "#B4474F",
+     "separator": "#333A2E24",
+     "ink": {
+      "width": 0,
+      "shadow": "#3D6B5433",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 7
+     }
+    },
+    "dark": {
+     "page": "#231C18",
+     "card": "#302722",
+     "well": "#18130F",
+     "text": "#FAF4E6",
+     "dim": "#C4B6A2",
+     "accent": "#B9D6A0",
+     "onAccent": "#1C2A16",
+     "destructive": "#FFA898",
+     "badge": "#B4474F",
+     "separator": "#33FAF4E6",
+     "ink": {
+      "width": 0,
+      "shadow": "#80000000",
+      "shadowX": 0,
+      "shadowY": 3,
+      "shadowBlur": 7
+     }
+    },
+    "fontWeights": [
+     400,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/cottage-cover-029ca269.webp"
+  },
+  {
+   "id": "crayon",
+   "title": "Crayon",
+   "tagline": "Crayon blue on paper, in a hand-drawn letter.",
+   "group": "Light",
+   "price": "$0.99",
+   "dark": false,
+   "pack": {
+    "path": "packs/crayon-6.zip",
+    "sha256": "025fa465a36274fe3f8e01a1b6cb28918cdedf56d556fdd1e8a9140f7bf9e32d",
+    "size": 160867,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#FBF7EC",
+    "card": "#FFFDF6",
+    "accent": "#2F62C9"
+   },
+   "look": {
+    "format": 2,
+    "id": "crayon",
+    "version": 6,
+    "title": "Crayon",
+    "minEngine": 2,
+    "font": "Patrick Hand",
+    "corners": {
+     "card": 18
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#FBF7EC",
+     "card": "#FFFDF6",
+     "well": "#F1EAD8",
+     "text": "#33313F",
+     "dim": "#5F5B6C",
+     "accent": "#2F62C9",
+     "onAccent": "#FFFFFF",
+     "destructive": "#C2322A",
+     "badge": "#D63A30",
+     "separator": "#5933313F",
+     "ink": {
+      "line": "#33313F",
+      "width": 2.8,
+      "shadow": "#00000000",
+      "shadowX": 0,
+      "shadowY": 0,
+      "wobble": 1.7
+     }
+    },
+    "dark": {
+     "page": "#FBF7EC",
+     "card": "#FFFDF6",
+     "well": "#F1EAD8",
+     "text": "#33313F",
+     "dim": "#5F5B6C",
+     "accent": "#2F62C9",
+     "onAccent": "#FFFFFF",
+     "destructive": "#C2322A",
+     "badge": "#D63A30",
+     "separator": "#5933313F",
+     "ink": {
+      "line": "#33313F",
+      "width": 2.8,
+      "shadow": "#00000000",
+      "shadowX": 0,
+      "shadowY": 0,
+      "wobble": 1.7
+     }
+    },
+    "fontWeights": [
+     400
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/crayon-cover-a7e2b7b5.webp"
+  },
+  {
+   "id": "bauhaus",
+   "title": "Bauhaus",
+   "tagline": "Paper, ink and primary blue. Thin rules, square corners.",
+   "group": "Light",
+   "price": "$0.99",
+   "dark": false,
+   "pack": {
+    "path": "packs/bauhaus-6.zip",
+    "sha256": "541fe4ab247fc0691a90582019b9631209c291039dc1558ae1f4e635fb14d5ac",
+    "size": 27939,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#EEE7D8",
+    "card": "#F8F3E8",
+    "accent": "#1E4B9A"
+   },
+   "look": {
+    "format": 2,
+    "id": "bauhaus",
+    "version": 6,
+    "title": "Bauhaus",
+    "minEngine": 2,
+    "font": "Jost",
+    "corners": {
+     "card": 4
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#EEE7D8",
+     "card": "#F8F3E8",
+     "well": "#E0D7C3",
+     "text": "#1B1A18",
+     "dim": "#55504A",
+     "accent": "#1E4B9A",
+     "onAccent": "#FFFFFF",
+     "destructive": "#A8231A",
+     "badge": "#C62F25",
+     "separator": "#331B1A18",
+     "ink": {
+      "line": "#1B1A18",
+      "width": 1
+     }
+    },
+    "dark": {
+     "page": "#141413",
+     "card": "#1F1E1C",
+     "well": "#0C0C0B",
+     "text": "#F2ECDD",
+     "dim": "#B5AE9F",
+     "accent": "#F0B323",
+     "onAccent": "#1B1A18",
+     "destructive": "#FF9A8F",
+     "badge": "#C62F25",
+     "separator": "#33F2ECDD",
+     "ink": {
+      "line": "#F2ECDD",
+      "width": 1
+     }
+    },
+    "fontWeights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/bauhaus-cover-31e6d6dd.webp"
+  },
+  {
+   "id": "tropical",
+   "title": "Tropical",
+   "tagline": "Warm sand and sea green, in a round typeface.",
+   "group": "Light",
+   "price": "$0.99",
+   "dark": false,
+   "pack": {
+    "path": "packs/tropical-6.zip",
+    "sha256": "02de477a9ee4dde459ef8bbabb789e039b8d77a84b27b93e80f9124bd2d84303",
+    "size": 129072,
+    "version": 6,
+    "minEngine": 2
+   },
+   "swatch": {
+    "page": "#FFF9E8",
+    "card": "#FFFFFF",
+    "accent": "#00796B"
+   },
+   "look": {
+    "format": 2,
+    "id": "tropical",
+    "version": 6,
+    "title": "Tropical",
+    "minEngine": 2,
+    "font": "Baloo 2",
+    "corners": {
+     "card": 24
+    },
+    "dashedSeparators": false,
+    "light": {
+     "page": "#FFF9E8",
+     "card": "#FFFFFF",
+     "well": "#F7ECCB",
+     "text": "#12332E",
+     "dim": "#4A6660",
+     "accent": "#00796B",
+     "onAccent": "#FFFFFF",
+     "destructive": "#B3261E",
+     "badge": "#C2334F",
+     "separator": "#1F12332E",
+     "ink": {
+      "width": 0,
+      "shadow": "#400E6B5A",
+      "shadowX": 0,
+      "shadowY": 4,
+      "shadowBlur": 9
+     }
+    },
+    "dark": {
+     "page": "#0B2622",
+     "card": "#143631",
+     "well": "#071B18",
+     "text": "#FFF9E8",
+     "dim": "#B0CCC4",
+     "accent": "#5FE0C8",
+     "onAccent": "#06221E",
+     "destructive": "#FF9A8F",
+     "badge": "#C2334F",
+     "separator": "#24FFF9E8",
+     "ink": {
+      "width": 0,
+      "shadow": "#73000000",
+      "shadowX": 0,
+      "shadowY": 4,
+      "shadowBlur": 9
+     }
+    },
+    "fontWeights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "backdrop": "backdrop.webp"
+   },
+   "cover": "previews/tropical-cover-0468e894.webp"
+  }
+ ]
+}
