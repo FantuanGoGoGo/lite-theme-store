@@ -1,16 +1,16 @@
 {
  "format": 2,
- "revision": 8,
+ "revision": 9,
  "billing": false,
  "groups": [
   "Light",
   "Dark"
  ],
  "featured": [
-  "aurora",
-  "tarot",
+  "tropical",
   "cottage",
-  "tropical"
+  "tarot",
+  "aurora"
  ],
  "revoked": [],
  "themes": [
