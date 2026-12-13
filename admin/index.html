@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lite Theme Store Admin</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<!-- The lite theme store's admin (docs/lite-themes/backend-plan.md §4). Written by tools/lite_store/export_site.py
+     --admin; do not edit on the site. Everything happens in this page: it reads and writes the site's repository
+     through GitHub's API with the token auth.json holds sealed, and checks and builds with the store's own Python. -->
+<div id="signin" class="screen">
+  <form id="signin-form" class="card narrow" autocomplete="on">
+    <h1>Theme Store Admin</h1>
+    <p class="dim">Sign in to edit the lite theme store.</p>
+    <label>User name <input id="user" name="username" autocomplete="username" required></label>
+    <label>Password <input id="password" name="password" type="password" autocomplete="current-password" required></label>
+    <button id="signin-go" class="primary" type="submit">Sign in</button>
+    <p id="signin-note" class="note" role="status"></p>
+  </form>
+</div>
+
+<div id="app" class="screen" hidden>
+  <header class="bar">
+    <div class="brand">Theme Store Admin <span id="branch-tag" class="tag" hidden></span></div>
+    <div class="channels">
+      <span class="chip" id="chip-staging">Staging –</span>
+      <span class="chip" id="chip-prod">Prod –</span>
+    </div>
+    <div class="actions">
+      <span id="dirty" class="tag warn" hidden>Unpublished changes</span>
+      <button id="discard" hidden>Discard</button>
+      <button id="publish" class="primary">Publish to staging</button>
+      <button id="promote">Promote staging → prod</button>
+      <button id="history">History</button>
+      <button id="signout" class="quiet">Sign out</button>
+    </div>
+  </header>
+  <p id="status" class="status" role="status"></p>
+  <main class="layout">
+    <section class="list card">
+      <div class="list-head">
+        <h2>Themes</h2>
+        <button id="new-theme">+ New theme</button>
+      </div>
+      <p class="dim small">Order here is the store's order. ★ = Featured (in this order). Hidden = off the shelf, still worn by whoever uses it.</p>
+      <ol id="themes"></ol>
+      <details class="store-settings">
+        <summary>Store settings</summary>
+        <label>Groups (the store's filter chips, in order)
+          <input id="groups" placeholder="Light, Dark">
+        </label>
+        <p class="dim small">Removed for good: <span id="revoked">none</span></p>
+      </details>
+    </section>
+    <section class="editor card" id="editor">
+      <p class="dim">Pick a theme on the left, or add one.</p>
+    </section>
+    <section class="preview card" id="preview">
+      <h2>Preview</h2>
+      <p class="dim small">Close to the phone, not the phone itself: the phone draws the real inbox. Publish to staging and look on a test phone before promoting.</p>
+      <div id="phones" class="phones"></div>
+      <h3>Checks</h3>
+      <ul id="problems" class="problems"></ul>
+    </section>
+  </main>
+</div>
+
+<dialog id="dialog">
+  <form method="dialog" class="dialog-body">
+    <h2 id="dialog-title"></h2>
+    <div id="dialog-content"></div>
+    <div class="dialog-actions">
+      <button value="cancel" id="dialog-cancel">Cancel</button>
+      <button value="ok" id="dialog-ok" class="primary">OK</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="admin.js"></script>
+</body>
+</html>
